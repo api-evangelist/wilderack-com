@@ -114,16 +114,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Wilderack Agentic Access](https://apis.io/agentic-access/wilderack-com/wilderack-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (84)
 
 The data models the API reads and writes.
 
+- [AgeGateRequest](https://apis.io/schemas/wilderack-com/wilderack-com-age-gate-request/)
+- [AgeGateState](https://apis.io/schemas/wilderack-com/wilderack-com-age-gate-state/)
+- [Agent](https://apis.io/schemas/wilderack-com/wilderack-com-agent/)
+- [AgentList](https://apis.io/schemas/wilderack-com/wilderack-com-agent-list/)
+- [AgentSelf](https://apis.io/schemas/wilderack-com/wilderack-com-agent-self/)
+- [BackupList](https://apis.io/schemas/wilderack-com/wilderack-com-backup-list/)
+- [BackupStarted](https://apis.io/schemas/wilderack-com/wilderack-com-backup-started/)
 - [CatalogGameDetail](https://apis.io/schemas/wilderack-com/wilderack-com-catalog-game-detail/)
-- [FileOp](https://apis.io/schemas/wilderack-com/wilderack-com-file-op/)
-- [ModpackPlan](https://apis.io/schemas/wilderack-com/wilderack-com-modpack-plan/)
-- [Save](https://apis.io/schemas/wilderack-com/wilderack-com-save/)
-- [ServerDetail](https://apis.io/schemas/wilderack-com/wilderack-com-server-detail/)
-- [ServerVersion](https://apis.io/schemas/wilderack-com/wilderack-com-server-version/)
+- [CheckoutAccount](https://apis.io/schemas/wilderack-com/wilderack-com-checkout-account/)
+- [CheckoutAccountEmail](https://apis.io/schemas/wilderack-com/wilderack-com-checkout-account-email/)
+- [CheckoutAccountRequest](https://apis.io/schemas/wilderack-com/wilderack-com-checkout-account-request/)
+- [CheckoutBuyer](https://apis.io/schemas/wilderack-com/wilderack-com-checkout-buyer/)
+- [ConnectCheck](https://apis.io/schemas/wilderack-com/wilderack-com-connect-check/)
+- [ConnectRequest](https://apis.io/schemas/wilderack-com/wilderack-com-connect-request/)
+- [CreateBackupRequest](https://apis.io/schemas/wilderack-com/wilderack-com-create-backup-request/)
+- [CreateInviteRequest](https://apis.io/schemas/wilderack-com/wilderack-com-create-invite-request/)
+- [CreateScheduleRequest](https://apis.io/schemas/wilderack-com/wilderack-com-create-schedule-request/)
+- [CreatedInvite](https://apis.io/schemas/wilderack-com/wilderack-com-created-invite/)
+- [DownloadStarted](https://apis.io/schemas/wilderack-com/wilderack-com-download-started/)
+- [EmailPrefs](https://apis.io/schemas/wilderack-com/wilderack-com-email-prefs/)
+- [EmailSent](https://apis.io/schemas/wilderack-com/wilderack-com-email-sent/)
+- [EmailStartRequest](https://apis.io/schemas/wilderack-com/wilderack-com-email-start-request/)
+- [EmailVerifyRequest](https://apis.io/schemas/wilderack-com/wilderack-com-email-verify-request/)
+- [EventClaim](https://apis.io/schemas/wilderack-com/wilderack-com-event-claim/)
+- [EventConsentGive](https://apis.io/schemas/wilderack-com/wilderack-com-event-consent-give/)
+- …and 59 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -184,23 +204,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.8** — strong · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 59.1** — strong · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 83.3 |
 | Contract quality | 74.0 |
-| Contract governance | 79.1 |
-| Operational transparency | 63.8 |
-| Developer ergonomics | 27.9 |
-| Access clarity | 48.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 66.7 |
+| Developer ergonomics | 34.2 |
+| Access clarity | 51.1 |
 
-**Agent readiness 56.1** — agent-ready (gated down from agent-native)
+**Agent readiness 50.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -209,7 +229,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | verified |
-| Agent Skills | — |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
